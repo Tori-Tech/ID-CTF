@@ -7,7 +7,9 @@ There are two parts to this project, a CTF challenge that gives users a chance t
 The CTF is coded in Python/Flask. It is designed to mimic an age-restricted website, which for the purposes of this challenge, is called "OnlyBlogs". Attempting to log in as an unverified/under 18 user results in an error and forces "ID" verification, which is done simply by pressing a button. The goal of the CTF is to abuse the vulnerabilities within the application, find the flag, and dump the database. It serves as both a fun challenge and a reminder that storing PII (Personally Identifiable Information) in a database is **never** a wise idea, regardless of how secure the database seems to be.
 
 ## WARNING:
-This is an intentionally vulnerable web app that runs with Flask debug mode enabled on `0.0.0.0`. Only run this on a trusted network. 
+This is an intentionally vulnerable web app that runs with Flask debug mode enabled on `0.0.0.0`. Only run this on a trusted network.
+This project is for **educational and authorized testing purposes only**. The developer does not claim responsibility for any misuse of this application. Don't hack illegally!
+
 
 
 ## Installation & Setup:
