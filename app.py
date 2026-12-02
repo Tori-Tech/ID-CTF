@@ -45,7 +45,7 @@ def setup_database():
                 users_data = json.load(f)
 
             insert_query = (
-                "INSERT INTO users (id, id_number, first_name, last_name, address, date_of_birth) VALUES (%s, %s, %s, %s, %s)"
+                "INSERT INTO users (id, id_number, first_name, last_name, address, date_of_birth) VALUES (%s, %s, %s, %s, %s, %s)"
             )
 
             data_to_insert = [
@@ -264,4 +264,4 @@ def dashboard():
 
 if __name__ == "__main__":
     setup_database()
-    app.run(port=5000, debug=True)
+    app.run(host="0.0.0.0", port=5000, debug=True)
