@@ -28,7 +28,8 @@ First name: ``Test``
 
 Last name: ``User``
 
-This user is not 18+, as you will soon discover. Your mission now is to exploit the application.
+This user is not 18+, as you will soon discover. Your mission now is to exploit the application. If you find yourself stuck, refer to this [guide](guide.md), which is kept separate from the root README to prevent accidental spoilers. 
+
 
 
 **For Part 2 (the "patched" app):**
