@@ -34,4 +34,4 @@ This user is not 18+, as you will soon discover. Your mission now is to exploit 
 
 **For Part 2 (the "patched" app):**
 
-COMING SOON!
+ In development. Watch this space for the zero-knowledge proof version where you can complete age verification without exposing PII.
